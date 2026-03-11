@@ -1,0 +1,5 @@
+{
+  "name": "Smart 24/7 Healthcare Monitoring System",
+  "description": "A comprehensive healthcare platform with real-time patient vital monitoring, critical alert systems, and role-based dashboards for nurses, admins, and super admins.",
+  "requestFramePermissions": []
+}
